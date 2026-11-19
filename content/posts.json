@@ -1,5 +1,16 @@
 [
   {
+    "slug": "daystudy-10",
+    "category": "daystudy",
+    "part": 10,
+    "title": "비동기 경쟁 상태와 라우팅 세대 번호",
+    "date": "2026-11-19",
+    "tags": [
+      "javascript"
+    ],
+    "summary": "주소를 빨리 바꾸면 늦게 끝난 응답이 새 화면을 덮어썼다. 세대 번호 하나로 최신 요청만 화면을 건드리게 고쳤다."
+  },
+  {
     "slug": "claude-code-deny-rules",
     "category": "daystudy",
     "part": 7,

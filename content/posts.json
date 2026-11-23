@@ -1,5 +1,16 @@
 [
   {
+    "slug": "daystudy-10",
+    "category": "daystudy",
+    "part": 10,
+    "title": "링크를 지키는 자리표시자",
+    "date": "2026-11-23",
+    "tags": [
+      "markdown"
+    ],
+    "summary": "직접 만든 마크다운 파서에서 강조 정규식이 링크 href 속까지 건드리던 버그를 자리표시자로 막았다."
+  },
+  {
     "slug": "claude-code-deny-rules",
     "category": "daystudy",
     "part": 7,

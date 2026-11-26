@@ -1,5 +1,16 @@
 [
   {
+    "slug": "daystudy-10",
+    "category": "daystudy",
+    "part": 10,
+    "title": "비동기 경쟁 조건과 정규식 적용 순서",
+    "date": "2026-11-26",
+    "tags": [
+      "javascript"
+    ],
+    "summary": "코덱스 리뷰로 찾은 버그 둘 — 늦게 끝난 라우팅이 화면을 덮어쓰는 경쟁 조건, 링크 URL을 망가뜨리는 정규식 순서."
+  },
+  {
     "slug": "claude-code-deny-rules",
     "category": "daystudy",
     "part": 7,

@@ -1,5 +1,14 @@
 [
   {
+    "slug": "daystudy-10",
+    "category": "daystudy",
+    "part": 10,
+    "title": "레이스 컨디션과 정규식 순서",
+    "date": "2026-11-30",
+    "tags": ["javascript"],
+    "summary": "블로그 본체 첫 코드 리뷰에서 나온 두 버그 — 세대 번호로 막은 레이스 컨디션, 자리표시자로 막은 정규식 간섭."
+  },
+  {
     "slug": "claude-code-deny-rules",
     "category": "daystudy",
     "part": 7,

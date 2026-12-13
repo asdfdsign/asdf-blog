@@ -1,5 +1,16 @@
 [
   {
+    "slug": "daystudy-10",
+    "category": "daystudy",
+    "part": 10,
+    "title": "CSS 변수와 로컬스토리지로 테마 공유하기",
+    "date": "2026-12-13",
+    "tags": [
+      "web"
+    ],
+    "summary": "독립된 앱도 팔레트 변수와 localStorage theme 키를 공유하면 하나처럼 보인다. iframe 판별까지."
+  },
+  {
     "slug": "claude-code-deny-rules",
     "category": "daystudy",
     "part": 7,

@@ -1,5 +1,16 @@
 [
   {
+    "slug": "daystudy-10",
+    "category": "daystudy",
+    "part": 10,
+    "title": "완성된 HTML을 다시 정규식으로 건드리면 안 되는 이유",
+    "date": "2026-12-29",
+    "tags": [
+      "markdown"
+    ],
+    "summary": "링크 주소에 *가 있으면 기울임 정규식이 href 안쪽까지 훑어 링크를 깼다. 자리표시자로 완성품과 재료를 분리한 기록."
+  },
+  {
     "slug": "claude-code-deny-rules",
     "category": "daystudy",
     "part": 7,

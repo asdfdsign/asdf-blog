@@ -1,5 +1,16 @@
 [
   {
+    "slug": "daystudy-10",
+    "category": "daystudy",
+    "part": 10,
+    "title": "코드 리뷰가 찾아낸 숨은 버그들",
+    "date": "2026-12-30",
+    "tags": [
+      "javascript"
+    ],
+    "summary": "정규식이 완성된 링크까지 먹어치우는 버그, 로딩 경합, 쓰레기 테마값 — 리뷰가 찾은 문제 세 가지."
+  },
+  {
     "slug": "claude-code-deny-rules",
     "category": "daystudy",
     "part": 7,
